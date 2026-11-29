@@ -19,8 +19,8 @@ int main(int argc, char **argv)
         printf("[%#" PRIx64 ", %#" PRIx64 "]  (%" PRIu64 " bytes)\n",
                regions.items[i].start, regions.items[i].end,
                regions.items[i].end - regions.items[i].start);
-        
-        free(regions.items);
-        return 0;
     }
+
+    free(regions.items);
+    return 0;
 }
