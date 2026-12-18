@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Binarele proiectului
+program
+d4c_track
+benchmarks/r_benchmark
+tests/dummy_target
